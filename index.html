@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+  <!-- SEO Meta Tags -->
+  <title>Gesture Chess - AI-Powered Hand-Tracking Chess Game</title>
+  <meta name="description"
+    content="Play chess using hand gestures! Gesture Chess uses MediaPipe hand tracking and Stockfish AI to create an immersive, screen-free chess experience. No keyboard or mouse needed." />
+  <meta name="keywords"
+    content="gesture chess, hand tracking, AI chess, MediaPipe, Stockfish, motion control, accessibility, computer vision" />
+  <meta name="author" content="Gesture Chess" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Gesture Chess - AI-Powered Hand-Tracking Chess Game" />
+  <meta property="og:description" content="Play chess using natural hand gestures powered by MediaPipe and AI" />
+  <meta property="og:type" content="website" />
+
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#050508" />
+
+  <!-- Preconnect to CDNs -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <style>
+    /* Critical CSS for initial load */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #050508;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+
+    #root {
+      width: 100vw;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .loader {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .loader-spinner {
+      width: 48px;
+      height: 48px;
+      border: 4px solid rgba(99, 102, 241, 0.2);
+      border-top-color: #6366f1;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .loader-text {
+      color: #94a3b8;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root">
+    <!-- Initial Loader -->
+    <div class="loader">
+      <div class="loader-spinner"></div>
+      <span class="loader-text">Loading Gesture Chess...</span>
+    </div>
+  </div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
